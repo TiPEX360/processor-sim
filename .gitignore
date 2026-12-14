@@ -1,0 +1,26 @@
+# Visual Studio Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Build output
+/build/
+/cmake-build-*/
+/bin/
+*.dSYM/
+
+# Compiled artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Clang tooling cache and generated compilation database
+.cache/clangd/
+compile_commands.json
